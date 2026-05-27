@@ -23,6 +23,7 @@
 | 14 | [最小化算法行为](14-minimize-algorithm.md) | Partition Refinement 深度分析 | same_mappings、收敛特征、正确性 |
 | 15 | [差分编码](15-diff-encode.md) | DAG 差分压缩 | diff_weight、make_relative、2m 保证 |
 | 16 | [内核匹配引擎](16-kernel-match-engine.md) | 运行时 DFA 执行 | match_char 宏、CHFA 查表、verify_dfa |
+| 17 | [等价类](17-equivalence-classes.md) | 字符等价类压缩 | 增量分裂算法、EC→CHFA 协同、实测数据 |
 
 ## 阅读路径
 
