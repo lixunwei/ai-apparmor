@@ -21,6 +21,8 @@
 | 12 | [DFA 可视化](12-dfa-visualization.md) | Graphviz DFA 图 + 源码对照 | 状态图解读、权限编码、生成方法 |
 | 13 | [Firefox DFA 分析](13-firefox-dfa-analysis.md) | 复杂策略深度分析 | 最小化效果、压缩率、性能数据 |
 | 14 | [最小化算法行为](14-minimize-algorithm.md) | Partition Refinement 深度分析 | same_mappings、收敛特征、正确性 |
+| 15 | [差分编码](15-diff-encode.md) | DAG 差分压缩 | diff_weight、make_relative、2m 保证 |
+| 16 | [内核匹配引擎](16-kernel-match-engine.md) | 运行时 DFA 执行 | match_char 宏、CHFA 查表、verify_dfa |
 
 ## 阅读路径
 
@@ -35,10 +37,10 @@
 ### 路径 B：DFA 算法深入
 
 ```
-01-expr-tree → 02-hfa → 03-chfa → 04-aare-rules
+01-expr-tree → 02-hfa → 14-minimize → 15-diff-encode → 03-chfa → 16-kernel-match
 ```
 
-Dragon Book §3.9.2 直接法的工程实现，适合对编译原理有基础的读者。
+从正则 AST → DFA 构建 → 最小化 → 差分 → 压缩 → 内核匹配，完整数据通路。
 
 ### 路径 C：只看 API 和工具
 
